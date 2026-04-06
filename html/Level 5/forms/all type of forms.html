@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <form action="/contact-me">
+        <label for="email">username:</label>
+        <input type="text" id="email" placeholder="email" required="true"><br><br><hr>
+
+        <label for="4 digit password">User Password:</label>
+        <input type="password" id="4 digit password" placeholder="4 digit password" value="abcd"><br><br><hr>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" placeholder="input date"><br><br><hr>
+
+        file: <input type="file"><br><br><hr>
+
+        color:<input type="color"><br><br><hr>
+
+        price range:<input type="range"><br><br><hr>
+
+        Poke me:<input type="button" value="poked"><br><br><hr>
+        
+     <table border="1">
+         <tr>
+            <th>
+             <label for="male">male:</label>
+             <input type="radio" value="male" id="male" name="gender">
+            </th>
+         </tr>
+          <br><br>
+
+        <tr>
+           <th>
+             <label for="female">female:</label>
+             <input type="radio" value="female" id="female" name="gender">
+           </th>
+        </tr>
+          <br><br>
+
+        <tr>
+           <th>
+             <label for="other">other:</label>
+             <input type="radio" value="other" id="other" name="gender">
+            </th>
+         </tr>
+     </table><br><br><hr>
+
+        <label for="HTML">HTML:</label>
+        <input type="checkbox" value="HTML" id="HTML" name="gender"><br><br>
+
+        <label for="CSS">CSS:</label>
+        <input type="checkbox" value="CSS" id="CSS" name="gender"><br><br>
+
+        <label for="Javascript">Javascript:</label>
+        <input type="checkbox" value="Javascript" id="Javascript" name="gender"><br><br><hr>
+
+        <label for="Country">Country:</label>
+          <select id="Country" name="Country">
+          <option value="India">India</option>
+          <option value="Dubai">Dubai</option>
+          <option value="Australia">Australia</option>
+          <option value="Paris">Paris</option>
+        </select><br><hr>
+
+        <center>
+        <textarea name="story" id="story" rows="2" column="40">default text lorem 50</textarea><center><br><hr>
+
+        <input type="Submit">
+
+    </form>
+</body>
+</html>
